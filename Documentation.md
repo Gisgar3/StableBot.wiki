@@ -1,0 +1,1 @@
+In order to use StableBot in an efficient way, we ask that you <b>fully</b> read this documentation!
