@@ -24,4 +24,6 @@ Most of the commands built for StableBot are 'community-friendly', meaning all l
 <b>!stable ban</b> ~ Ban user mentioned in command from server.  
 <b>!stable status</b> ~ Receive status of bot.  
 <b>!stable kick</b> ~ Kick user mentioned in command from server.  
-<b>!stable version</b> ~ Retrieve current version of StableBot.
+<b>!stable version</b> ~ Retrieve current version of StableBot.  
+<b>!stable repo</b> ~ Retrieve repository link for StableBot.  
+<b>!stable docs</b> ~ Retrieve documentation link for StableBot.  
